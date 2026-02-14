@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurante Arrabal – Authentic Mediterranean Dining in Seville</title>
+    <meta name="description" content="Spanish & Mediterranean Restaurant in Seville. Traditional Flavours, Elegant Atmosphere, Memorable Experiences.">
+    <link rel="stylesheet" href="styles.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header id="header">
+        <nav class="navbar">
+            <div class="logo">
+                <a href="#home">Restaurante <span>Arrabal</span></a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Home / Hero Section -->
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h1 class="fade-in">Restaurante Arrabal</h1>
+                <h2 class="fade-in delay-1">Authentic Mediterranean Dining in Seville</h2>
+                <p class="fade-in delay-2">Traditional Flavours • Elegant Atmosphere • Memorable Experiences</p>
+                <div class="hero-description fade-in delay-3">
+                    Located in the heart of Seville, Restaurante Arrabal offers a refined Mediterranean and Spanish dining experience, combining fresh local ingredients with traditional recipes and modern presentation.
+                </div>
+                <div class="hero-btns fade-in delay-4">
+                    <a href="#menu" class="btn btn-primary">View Menu</a>
+                    <a href="#contact" class="btn btn-secondary">Reserve a Table</a>
+                </div>
+            </div>
+            <div class="hero-overlay"></div>
+        </section>
+
+        <!-- About Us Section -->
+        <section id="about" class="about">
+            <div class="container">
+                <div class="about-grid">
+                    <div class="about-text">
+                        <h2 class="section-title">About Restaurante Arrabal</h2>
+                        <p>Restaurante Arrabal brings together authentic Spanish culinary traditions and contemporary Mediterranean flavours. Situated on C/ Gustavo Bacarisas, our restaurant offers a welcoming and stylish setting ideal for family gatherings, romantic dinners, and special occasions.</p>
+                        <ul class="highlight-points">
+                            <li><i class="fas fa-check"></i> Fresh seasonal ingredients</li>
+                            <li><i class="fas fa-check"></i> Traditional tapas & signature mains</li>
+                            <li><i class="fas fa-check"></i> Fine Spanish wines</li>
+                            <li><i class="fas fa-check"></i> Cozy indoor seating</li>
+                            <li><i class="fas fa-check"></i> Elegant dining atmosphere</li>
+                        </ul>
+                    </div>
+                    <div class="about-image">
+                        <img src="https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?auto=format&fit=crop&w=800&q=80" alt="About Arrabal Interior" class="img-rounded">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery Section -->
+        <section id="gallery" class="gallery">
+            <div class="container">
+                <h2 class="section-title text-center">Our Gallery</h2>
+                <div class="gallery-grid">
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1593504049359-7b5655380537?auto=format&fit=crop&w=600&q=80" alt="Tapas Plates">
+                        <div class="gallery-overlay"><span>Tapas Plates</span></div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1534080564617-1906f366059d?auto=format&fit=crop&w=600&q=80" alt="Seafood Dishes">
+                        <div class="gallery-overlay"><span>Seafood Dishes</span></div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1534080564617-1906f366059d?auto=format&fit=crop&w=600&q=80" alt="Paella">
+                        <div class="gallery-overlay"><span>Paella</span></div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?auto=format&fit=crop&w=600&q=80" alt="Wine and Sangria">
+                        <div class="gallery-overlay"><span>Wine & Sangria</span></div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1550966841-3ee7adac169a?auto=format&fit=crop&w=600&q=80" alt="Interior">
+                        <div class="gallery-overlay"><span>Interior Dining</span></div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=600&q=80" alt="Terrace">
+                        <div class="gallery-overlay"><span>Outdoor Terrace</span></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Menu / Specialties Section -->
+        <section id="menu" class="menu">
+            <div class="container">
+                <h2 class="section-title text-center">Our Specialties</h2>
+                <div class="menu-tabs">
+                    <button class="menu-tab active" data-target="tapas">Tapas</button>
+                    <button class="menu-tab" data-target="mains">Main Dishes</button>
+                    <button class="menu-tab" data-target="desserts">Desserts & Drinks</button>
+                </div>
+                <div class="menu-content">
+                    <div class="menu-category active" id="tapas">
+                        <div class="menu-grid">
+                            <div class="menu-card">
+                                <h3>Jamón Ibérico</h3>
+                                <p>Premium acorn-fed Iberian ham sliced to perfection.</p>
+                            </div>
+                            <div class="menu-card">
+                                <h3>Croquetas</h3>
+                                <p>Homemade creamy croquettes with Iberian ham or porcini.</p>
+                            </div>
+                            <div class="menu-card">
+                                <h3>Patatas Bravas</h3>
+                                <p>Crispy potatoes with spicy Arrabal sauce and garlic alioli.</p>
+                            </div>
+                            <div class="menu-card">
+                                <h3>Salmorejo</h3>
+                                <p>Traditional Sevillian cold tomato cream with ham shavings.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="menu-category" id="mains">
+                        <div class="menu-grid">
+                            <div class="menu-card">
+                                <h3>Seafood Paella</h3>
+                                <p>Authentic Valencian style rice with fresh prawns, mussels, and squid.</p>
+                            </div>
+                            <div class="menu-card">
+                                <h3>Grilled Meats</h3>
+                                <p>Selection of premium Iberian pork cuts (Secreto, Presa) grilled over charcoal.</p>
+                            </div>
+                            <div class="menu-card">
+                                <h3>Fresh Fish of the Day</h3>
+                                <p>Directly from the Atlantic coast, prepared with Mediterranean herbs.</p>
+                            </div>
+                            <div class="menu-card">
+                                <h3>Mediterranean Rice Dishes</h3>
+                                <p>Creamy rice with seasonal vegetables and wild mushrooms.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="menu-category" id="desserts">
+                        <div class="menu-grid">
+                            <div class="menu-card">
+                                <h3>Traditional Spanish Desserts</h3>
+                                <p>Crema Catalana, Torrijas, and homemade Flan.</p>
+                            </div>
+                            <div class="menu-card">
+                                <h3>Sangria</h3>
+                                <p>Our signature fruit-infused red wine punch.</p>
+                            </div>
+                            <div class="menu-card">
+                                <h3>Spanish Wines</h3>
+                                <p>Curated selection from Rioja, Ribera del Duero, and Jerez.</p>
+                            </div>
+                            <div class="menu-card">
+                                <h3>Cocktails</h3>
+                                <p>Classic and modern creations with a Mediterranean twist.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="text-center mt-4">
+                    <a href="#" class="btn btn-secondary">Download Full Menu</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact & Reservations Section -->
+        <section id="contact" class="contact">
+            <div class="container">
+                <h2 class="section-title text-center">Visit & Reserve</h2>
+                <div class="contact-grid">
+                    <div class="contact-info">
+                        <div class="info-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h4>Location</h4>
+                                <p>C/ Gustavo Bacarisas, 1, Seville, Spain</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <h4>Phone</h4>
+                                <p>+34 954 123 456 (Placeholder)</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h4>Email</h4>
+                                <p>info@restaurantearrabal.com (Placeholder)</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-clock"></i>
+                            <div>
+                                <h4>Opening Hours</h4>
+                                <p>Mon - Sun: 13:00 - 16:30 | 20:00 - 23:30</p>
+                            </div>
+                        </div>
+                        <div class="map-container">
+                            <!-- Placeholder Map -->
+                            <div class="map-placeholder">
+                                <i class="fas fa-map-marked-alt"></i>
+                                <p>Interactive Map Placeholder</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="reservation-form">
+                        <h3>Book a Table</h3>
+                        <form id="booking-form">
+                            <div class="form-group">
+                                <input type="text" placeholder="Your Name" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="email" placeholder="Email Address" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="tel" placeholder="Phone Number" required>
+                            </div>
+                            <div class="form-row">
+                                <input type="date" required>
+                                <input type="time" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="number" placeholder="Number of Guests" min="1" required>
+                            </div>
+                            <div class="form-group">
+                                <textarea placeholder="Special Message (Optional)" rows="4"></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary w-100">Reserve Now</button>
+                            <a href="https://wa.me/34000000000" class="btn btn-whatsapp w-100 mt-2">
+                                <i class="fab fa-whatsapp"></i> Book via WhatsApp
+                            </a>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-logo">
+                    <h3>Restaurante Arrabal</h3>
+                    <p>Experience the soul of Mediterranean cuisine in the heart of Seville.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                        <li><a href="#menu">Menu</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Contact Us</h4>
+                    <p>C/ Gustavo Bacarisas, 1, Seville</p>
+                    <p>+34 954 123 456</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-tripadvisor"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Restaurante Arrabal – All Rights Reserved</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
